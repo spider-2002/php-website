@@ -13,6 +13,7 @@
     <?php include "includes/header.php" ?>
 
     <h2>Hello PHP</h2>
+    <h2>Test</h2>
 
     <?php include "includes/footer.php" ?>
 
